@@ -1,6 +1,6 @@
 # How to Install
 
-**Install for using from anywhere from your pc ** 
+**Install for using from anywhere from your pc**
 To get started with with this collection, follow these installation instructions:
 
 1. [Step 1: Download the Latest setup file from the [**Release**](https://github.com/justinweichTV/windows-cmd-tools)] section
