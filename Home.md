@@ -4,7 +4,7 @@ This is the start page of my wiki. Here, I will be sharing information about var
 
 ## Table of Contents
 
-- [How to install](./topic-1.md)
+- [How to install](./How-to-install.md)
 - [How to uninstall](./topic-2.md)
 - [How to Help](./topic-3.md)
 
