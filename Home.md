@@ -7,4 +7,7 @@ This is the start page of my wiki. Here, I will be sharing information about var
 - [How to install](https://github.com/justinweichTV/windows-cmd-tools/wiki/How-to-install)
 - [How to uninstall](./topic-2.md)
 - [How to Help](./topic-3.md)
+- [How to Get Serial key for setup file](https://scribehow.com/shared/How_to_get_your_key__sJsbOBNSSBeo9Red3NCrdQ)
+
+
 
