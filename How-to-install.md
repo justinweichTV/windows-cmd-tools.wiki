@@ -3,7 +3,7 @@
 **Install for using from anywhere from your pc**
 To get started with with this collection, follow these installation instructions:
 
-1. [Step 1: Download the Latest setup file from the [**Release**](https://github.com/justinweichTV/windows-cmd-tools)] section
+1. [Step 1: Download the Latest setup file from the [**Release**](https://github.com/justinweichTV/windows-cmd-tools/releases/) section]
 2. [Step 2: agree the licenses]
 3. [Step 3: Select instalation path (hint: to use this collection anywhere on your computer you schould use the windows folder!)]
 4. [Step 4: let it install]
@@ -12,7 +12,7 @@ To get started with with this collection, follow these installation instructions
 **Secured installation (Works only in the instalation path) ** 
 To get started with with this collection, follow these installation instructions:
 
-1. [Step 1: Download the Latest setup file called secured-setup from the [**Release**](https://github.com/justinweichTV/windows-cmd-tools)] section
+1. [Step 1: Download the Latest setup file called secured-setup from the [**Release**](https://github.com/justinweichTV/windows-cmd-tools/releases/) section]
 2. [Step 2: agree the licenses]
 3. [Step 3: Select instalation path (hint: to be secured, do not install these colaction in your windows folder)]
 4. [Step 4: let it install]
@@ -25,7 +25,7 @@ Before installing this collaction, make sure your system meets the following req
 
 - [at least Windows10 20H2]
 - [2GB Ram]
-- [1GB ~ storage]
+- [100mb ~ storage]
 - [active internet conaction for some tools]
 - [Windows Defender as default antivirus.]
 
